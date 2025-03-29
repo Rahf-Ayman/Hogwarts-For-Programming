@@ -1,5 +1,42 @@
-# Hogwarts for Programming
+# Hogwarts for Programming 🪄🔮
 
+A web-based platform inspired by the magical world of Hogwarts, designed to teach programming through interactive courses, quizzes, and challenges. Users can enroll in courses, solve quizzes, and track their progress on leaderboards.
+
+This project was completed in collaboration with [Rahf](https://github.com/Rahf-Ayman) and [Badr](https://github.com/TrueBadr) as part of the IEEE ZSB Backend track.
+
+## Demo Images
+
+Below are some demo images of the project:
+
+- **Login Page**  
+  ![Login Page](./Images/login.png)
+
+- **Home Page**  
+  ![Home Page](./Images/home.png)
+
+- **Diagon Alley Page**  
+  ![Diagon Alley](./Images/diagonAlley.png)
+
+- **Course Enroll Page**  
+  ![Course Enroll Page](./Images/enroll.png)
+
+- **Quizzes Page**  
+  ![Quizzes Page](./Images/Quizes.png)
+
+- **Solve Quiz Page**  
+  ![Solve Quiz Page](./Images/solveQuiz.png)
+
+- **Leaderboard Page**  
+  ![Leaderboard](./Images/leaderboard.png)
+
+- **Profile Page**  
+  ![Profile Page](./Images/profile.png)
+
+
+- **Dashboard**  
+  ![Dashboard](./Images/Dashboard.png)
+
+  
 ## Contribution
 
 Follow these steps to set up the project on your local machine:
@@ -41,3 +78,6 @@ Follow these steps to set up the project on your local machine:
 - `vendor/`: Composer dependencies (generated after running `composer install`).
 - `.gitignore`: Specifies files and directories to exclude from version control.
 - `README.md`: Documentation for setting up and understanding the project.
+
+## ERD
+  ![ERD](./Schema/Hogwarts_ERD.png)

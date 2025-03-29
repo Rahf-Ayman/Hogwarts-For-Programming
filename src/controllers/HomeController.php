@@ -51,8 +51,13 @@ class HomeController {
         $quizzes = $this->getQuizzesForEnrolledCourses();
         $user = $_SESSION['user']; // Add this line to retrieve the user data
         $studentController = new StudentController();
+<<<<<<< HEAD
         $student = $studentController->getStudentByID($_SESSION['user']['id']);
         $user['points'] = $student['points']; //override the points value
+=======
+        $student = $studentController->getStudentByID($user['id']);
+        $user['points'] = $student['points']; // override the points value
+>>>>>>> 98df4abe11938e33083a32b292b7e6a46d04829f
         return Application::view('home', ['houses' => $houses, 'quizzes' => $quizzes, 'user' => $user]);
     }
 }
